@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+server/uploads/
+*.csv
+
+# Lock files (optional - uncomment if you want to ignore them)
+# package-lock.json
+# pnpm-lock.yaml
